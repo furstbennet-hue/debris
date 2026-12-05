@@ -1,0 +1,33 @@
+# ======================================================================
+#  NoDebris - config.yml
+#  Ersetzt natuerlich generiertes Ancient Debris im Nether durch einen anderen Block.
+#  Items (Netherite, Netherite-Scrap, Ancient Debris als Item), Crafting, Kisten-Loot
+#  und von Spielern platzierte Bloecke bleiben unberuehrt.
+#  Nach Aenderungen: /nodebris reload
+# ======================================================================
+
+# Womit wird Ancient Debris ersetzt? (Block-Name, z.B. NETHERRACK)
+replace-with: NETHERRACK
+
+# Welten, in denen das gilt. Leer = alle Nether-Welten (Dimension NETHER).
+# Beispiel: worlds: [world_nether]
+worlds: []
+
+# Auch bereits generierte (alte) Chunks bereinigen, sobald sie das erste Mal geladen werden?
+# Jeder Chunk wird dabei nur EINMAL geprueft und danach markiert. Danach platzierte Bloecke bleiben.
+# Achtung: Von Spielern platziertes Ancient Debris in alten, noch nie geladenen Chunks wird mit ersetzt.
+replace-in-existing-chunks: true
+
+# Neu generierte Chunks werden zusaetzlich mit ihren Nachbar-Chunks erneut geprueft, weil
+# Erzadern ueber Chunk-Grenzen hinweg wachsen koennen. So lange (Sekunden) gilt ein neuer Chunk dafuer als "frisch".
+neighbor-recheck-seconds: 30
+
+# Jede Ersetzung in der Konsole loggen
+log-replacements: false
+
+messages:
+  no-permission: "<red>Keine Berechtigung."
+  usage: "<gray>/nodebris <reload|scan|stats>"
+  reloaded: "<green>NoDebris neu geladen."
+  scan-started: "<green><count> geladene Chunks werden geprueft."
+  stats: "<gray>Seit dem Start ersetzt: <white><count> <gray>Ancient-Debris-Bloecke."

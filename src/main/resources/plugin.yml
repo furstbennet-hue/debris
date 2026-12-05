@@ -1,0 +1,14 @@
+name: NoDebris
+version: '${version}'
+main: de.nodebris.NoDebris
+api-version: '26.2'
+description: Verhindert natuerlich generiertes Ancient Debris im Nether
+commands:
+  nodebris:
+    description: NoDebris verwalten
+    usage: /nodebris <reload|scan|stats>
+    permission: nodebris.admin
+permissions:
+  nodebris.admin:
+    description: Darf /nodebris nutzen
+    default: op
